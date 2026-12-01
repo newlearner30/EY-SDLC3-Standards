@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a user-centered change with measurable acceptance criteria.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: Who is affected and what outcome do they need?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable, testable outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and risks
+      description: Note API, data, security, privacy, accessibility, or operational constraints. Do not include sensitive data.
+    validations:
+      required: false

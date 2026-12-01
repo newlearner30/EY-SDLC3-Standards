@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible defect in the Store Operations application.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Do not include customer data, credentials, or sensitive production details.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest sanitized set of steps and environment details.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: User impact and workaround
+    validations:
+      required: false
