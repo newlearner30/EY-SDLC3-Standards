@@ -41,7 +41,7 @@ Use the [lifecycle guide](docs/sdlc-lifecycle.md), [testing guide](docs/testing.
 
 - `.github/copilot-instructions.md` — project-wide Copilot context.
 - `.github/instructions/` — scoped backend, frontend, testing, and security rules.
-- `.github/agents/` — specialist implementation, QA, security, and release roles.
+- `.github/agents/` — specialist implementation, coding-standards, QA, security, and release roles.
 - `.github/skills/` — reusable delivery, API contract, test, and release-readiness playbooks.
 - `.github/prompts/` — repeatable feature, review, and release workflows.
 - `.github/workflows/reusable-project-ci.yml` — callable backend and frontend validation workflow.
